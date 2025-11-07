@@ -29,7 +29,7 @@ const [theme , setTheme ] = useState()
   <Navbar switchTheme = {switchTheme} theme={theme} />
   <div className= { theme ? " bg-gray-400 font-black"  :  "  bg-gray-900  placeholder:text-gray-700 font-black"}>
 
-<div className= "flex">
+<div className= "md:flex">
      <div className='p-8 '>
      <Form />
    </div> 
